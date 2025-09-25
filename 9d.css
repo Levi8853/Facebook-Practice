@@ -1,0 +1,21 @@
+div {
+    background-color: rgb(56, 56, 56);
+    width: 400px;
+    padding-bottom: 10px;
+}
+.install {
+    font-family: Arial;
+    font-size: 25px;
+    color:white;
+    margin-left: 15px;
+    display:inline-block;
+    margin-bottom: -30px;
+}
+.add {
+    font-family: Arial;
+    width: 330px;
+    font-size: 15px;
+    margin-left: 15px;
+    color:rgb(207, 207, 207);
+    display:inline-block;
+}

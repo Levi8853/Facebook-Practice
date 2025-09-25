@@ -1,0 +1,56 @@
+div {
+    text-align:center;
+}
+.google {
+    width: 250px;
+    margin-left: 0px;
+    margin-bottom: 0px;
+}
+.search { 
+    width: 300px;
+    text-align: left;
+    font-size: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 150px;
+    border-radius:17px;  
+    border-style: solid;
+    margin-top: 10px;
+    margin-right: 50px;
+    margin-left: 70px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.15);
+}
+.googlesearch {
+    width: 150px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    background-color: rgb(234, 234, 234);
+    font-size: 15px;
+    font-weight: bold;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 0px;
+    padding-right: 0px;
+    border-radius:2px;
+    border-color: transparent; 
+    border-style: solid;
+    margin-top: 60px;
+    margin-left: 0px;
+}
+.feelinglucky {
+    width: 150px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    background-color: rgb(234, 234, 234);
+    font-size: 15px;
+    font-weight: bold;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 0px;
+    padding-right: 0px;
+    border-radius:2px;
+    border-color: transparent;
+    border-style: solid;
+    margin-top: 60px;
+    margin-left: 8px;
+}
